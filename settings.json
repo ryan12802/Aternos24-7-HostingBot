@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "hardcorenyxie.aternos.me:45691",
+    "port": 45691,
     "version": "",
     "try-creative": false
   },
